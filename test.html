@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: auto; /* same as Tailwind’s table-auto */
+    }
+
+    th, td {
+      border: 1px solid #e5e7eb; /* light gray */
+      padding: 8px 12px;
+      font-size: 14px;
+    }
+
+    th {
+      background-color: #f3f4f6; /* light background */
+      font-weight: 600;
+      text-align: left;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fafafa;
+    }
+
+    tr:hover {
+      background-color: #f1f5f9;
+    }
+    </style>
+</head>
+<body>
+  <table class="">
+  <tr>
+    <th class="">Name</th>
+    <th class="">Description</th>
+  </tr>
+  <tr>
+    <td class="">Workflow A</td>
+    <td class="">Short</td>
+  </tr>
+  <tr>
+    <td class="">Workflow B</td>
+    <td class="">Very very long description which stretches the column</td>
+  </tr>
+</table>
+
+</body>
+</html>
