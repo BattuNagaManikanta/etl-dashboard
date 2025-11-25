@@ -47,22 +47,6 @@ Includes workflow status tracking, log viewing, retry operations, trend visualiz
 
 ---
 
-## 📁 Project Structure
-
-src/
-├── components/
-│ ├── WorkflowTable.jsx
-│ ├── LogsModal.jsx
-│ ├── UploadPanel.jsx
-│ └── TrendChart.jsx
-├── mock/
-│ └── mockApi.js
-└── App.jsx
-
-
-
----
-
 ## 🧠 Key Concepts
 
 ### **useState**
